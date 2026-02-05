@@ -1,0 +1,116 @@
+net start w32time
+
+w32tm /config /syncfromflags:manual /manualpeerlist:time.windows.com
+
+w32tm /resync
+
+  
+cd C:\Windows\System32
+cscript slmgr.vbs /skms kms.srv.crsoo.com:1688
+cscript slmgr.vbs /ato
+
+
+slmgr /ipk W269N-WFGWX-YVC9B-4J6C9-T83GX
+
+cd C:\Windows\System32
+cscript slmgr.vbs /skms kms8.msguides.com:1688
+cscript slmgr.vbs /ato
+
+
+
+  
+cd C:\Program Files (x86)\Microsoft Office\Office16
+
+or
+
+cd C:\Program Files\Microsoft Office\Office16
+3) Convert your Microsoft Office 365 from Retail to Volume License.
+
+for /f %x in ('dir /b ..\root\Licenses16\proplusvl_kms*.xrm-ms') do cscript ospp.vbs /inslic:"..\root\Licenses16\%x"
+4) Then activate Microsoft Office 365 using the following command.
+
+cd C:\Program Files\Microsoft Office\Office16
+for /f %x in ('dir /b ..\root\Licenses16\proplusvl_kms*.xrm-ms') do cscript ospp.vbs /inslic:"..\root\Licenses16\%x"
+
+cscript ospp.vbs /inpkey:XQNVK-8JYDB-WJ9W3-YJ8YR-WFG99
+cscript ospp.vbs /unpkey:BTDRB >nul
+cscript ospp.vbs /unpkey:KHGM9 >nul
+cscript ospp.vbs /unpkey:CPQVG >nul
+cscript ospp.vbs /sethst:kms8.msguides.com
+cscript ospp.vbs /setprt:1688
+cscript ospp.vbs /act
+pause
+
+------------------------------------------------------------------------------------------------------------------------
+
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>ჩემი სერვისი</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+    }
+    header {
+      background: #4f46e5;
+      color: white;
+      padding: 60px;
+      text-align: center;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      background: #4f46e5;
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      border-radius: 8px;
+      display: inline-block;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>აქ ჩაწერე შენი სერვისი</h1>
+  <p>მოკლე აღწერა – რატომ უნდა აგირჩიონ შენ</p>
+  <a class="btn" href="#contact">დაგვიკავშირდი</a>
+</header>
+
+<section>
+  <div class="box">
+    <h2>რას ვთავაზობ მომხმარებელს</h2>
+    <p>აქ აღწერე შენი სერვისი მარტივად და გასაგებად.</p>
+  </div>
+
+  <div class="box">
+    <h2>რატომ ჩვენ?</h2>
+    <p>✔ ხარისხი<br>✔ სისწრაფე<br>✔ ხელმისაწვდომი ფასი</p>
+  </div>
+
+  <div class="box" id="contact">
+    <h2>კონტაქტი</h2>
+    <p>📞 ტელეფონი: 555 00 00 00</p>
+    <p>📧 Email: example@gmail.com</p>
+  </div>
+</section>
+
+</body>
+</html>
+
+
+
